@@ -1,0 +1,146 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "pricing": "Pricing",
+    "procedure": "Procedure",
+    "testimonials": "Testimonials",
+    "bookNow": "Book Now",
+    "tagline": "Wash, Fold & Deliver",
+    "menu": "Menu"
+  },
+  "hero": {
+    "title": "LaundryLineRoma",
+    "subtitle": "WASH, FOLD & DELIVER",
+    "cta": "Book Your Wash",
+    "badge": "Professional Laundry Service in Rome",
+    "tagline": "Wash, Fold & Deliver",
+    "bookWash": "Book Your Wash",
+    "exploreServices": "Explore Services"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "We provide premium laundry services in Rome with quick turnaround times and eco-friendly practices."
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Professional Laundry Care, Delivered with Convenience",
+    "badge": "Our Services",
+    "heading": "Professional Laundry Care, Delivered with Convenience",
+    "description": "From hotel pickup to same-day delivery, LaundryLineRoma provides fast, reliable and professional laundry services for hotels across Rome. Enjoy your stay while we take care of your laundry."
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Transparent pricing with no hidden fees",
+    "badge": "Pricing",
+    "heading": "Transparent & Simple",
+    "standard": "Standard",
+    "tourDirectors": "Tour Directors",
+    "tdOffer": "TD & Drivers Offer",
+    "ironingExtra": "Ironing available at extra charge",
+    "freeIroning": "Free ironing service",
+    "dryClean": "Dry clean included (5 items)",
+    "priority": "Priority processing"
+  },
+  "procedure": {
+    "title": "How It Works",
+    "subtitle": "Simple 3-step process",
+    "badge": "Information & Procedure",
+    "heading": "Information & Procedure",
+    "description": "Four simple steps from booking to fresh, folded laundry."
+  },
+  "testimonials": {
+    "title": "What Our Customers Say",
+    "subtitle": "Real reviews from satisfied customers"
+  },
+  "booking": {
+    "title": "Book Your Service",
+    "subtitle": "Schedule your pickup in minutes",
+    "badge": "Quick Booking",
+    "heading": "Book Your Laundry Service",
+    "subtitleFull": "Start from €20 per bag · Minimum 10 bags · Hotel Pickup, Wash, Fold & Delivery ",
+    "fullName": "Full Name",
+    "email": "Email",
+    "phone": "Phone",
+    "tourCode": "Tour Code",
+    "company": "Company / Agency",
+    "hotel": "Hotel",
+    "date": "Date",
+    "time": "Time",
+    "notes": "Notes",
+    "selectCompany": "Select company...",
+    "selectHotel": "Select hotel...",
+    "selectDate": "Select date...",
+    "selectTime": "Select time...",
+    "submit": "Confirm Booking Request",
+    "sending": "Sending Request...",
+    "successTitle": "Booking Received!",
+    "successMessage": "We've received your request. Our team will confirm your pickup shortly.",
+    "done": "Done",
+    "placeholders": {
+      "fullName": "John Smith",
+      "email": "john@example.com",
+      "phone": "+39 333 123 4567",
+      "tourCode": "TC-2024-001",
+      "notes": "Any special requests or notes..."
+    },
+    "errors": {
+      "fullName": "Full name is required",
+      "email": "Please enter a valid email address",
+      "phone": "Phone number is required",
+      "tourCode": "Tour code is required",
+      "company": "Please select a company",
+      "hotel": "Please select a hotel",
+      "date": "Please select a date",
+      "time": "Please select a time"
+    },
+    "toast": {
+      "success": "Booking request sent",
+      "successDesc": "We will be in touch shortly with your pickup confirmation.",
+      "error": "Booking request could not be sent",
+      "errorDesc": "Please try again in a moment."
+    }
+  },
+  "review": {
+    "title": "Leave a Review",
+    "subtitle": "Share your experience",
+    "badge": "Leave a Review",
+    "heading": "Share Your Experience",
+    "subtitleFull": "We'd love to hear how we did.",
+    "yourName": "Your Name",
+    "yourEmail": "Your Email",
+    "service": "Service",
+    "selectService": "Select a service...",
+    "yourRating": "Your Rating",
+    "yourReview": "Your Review",
+    "submit": "Submit Review",
+    "submitting": "Submitting...",
+    "successTitle": "Review Posted!",
+    "successMessage": "Thank you for your feedback. We appreciate your input!",
+    "placeholders": {
+      "name": "Your name",
+      "email": "Your email",
+      "review": "Tell us about your experience..."
+    },
+    "errors": {
+      "name": "Your name is required",
+      "email": "Your email is required",
+      "emailInvalid": "Please enter a valid email",
+      "service": "Please select a service",
+      "rating": "Please select a rating"
+    },
+    "toast": {
+      "success": "Feedback received",
+      "successDesc": "Thank you for sharing your experience with us.",
+      "error": "Feedback could not be sent",
+      "errorDesc": "Please try again in a moment."
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "contact": "Contact Us",
+    "needHelp": "Need Help?",
+    "contactUs": "Contact us for any question"
+  }
+}

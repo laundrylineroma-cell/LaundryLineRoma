@@ -1,0 +1,146 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "Chi Siamo",
+    "services": "Servizi",
+    "pricing": "Prezzi",
+    "procedure": "Procedura",
+    "testimonials": "Recensioni",
+    "bookNow": "Prenota Ora",
+    "tagline": "FACILE, VELOCE & CONSEGNATO",
+    "menu": "Menu"
+  },
+  "hero": {
+    "title": "LaundryLineRoma",
+    "subtitle": "Wash, Fold & Deliver",
+    "cta": "Prenota il tuo lavaggio",
+    "badge": "Servizio di lavanderia professionale a Roma",
+    "tagline": "Wash, Fold & Deliver",
+    "bookWash": "Prenota il tuo lavaggio",
+    "exploreServices": "Esplora i Servizi"
+  },
+  "about": {
+    "title": "Chi Siamo",
+    "description": "Forniamo servizi di lavanderia premium a Roma con tempi rapidi e pratiche ecologiche."
+  },
+  "services": {
+    "title": "I Nostri Servizi",
+    "subtitle": "Servizio di lavanderia professionale, comodo e affidabile",
+    "badge": "I Nostri Servizi",
+    "heading": "Servizio di lavanderia professionale, comodo e affidabile",
+    "description": "Dal ritiro in hotel alla consegna in giornata, LaundryLineRoma offre servizi di lavanderia rapidi, affidabili e professionali per gli hotel di tutta Roma. Goditi il tuo soggiorno mentre noi ci prendiamo cura del tuo bucato."
+  },
+  "pricing": {
+    "title": "Prezzi",
+    "subtitle": "Prezzi trasparenti senza costi nascosti",
+    "badge": "Prezzi",
+    "heading": "Trasparente & Semplice",
+    "standard": "Standard",
+    "tourDirectors": "Direttori Turistici",
+    "tdOffer": "Offerta TD & Autisti",
+    "ironingExtra": "Stiro disponibile con supplemento",
+    "freeIroning": "Servizio stiratura gratuito",
+    "dryClean": "Lavaggio a secco incluso (5 articoli)",
+    "priority": "Elaborazione prioritaria"
+  },
+  "procedure": {
+    "title": "Come Funziona",
+    "subtitle": "Semplice processo in 3 passaggi",
+    "badge": "Informazioni e procedura",
+    "heading": "Informazioni e procedura",
+    "description": "Quattro semplici passaggi dalla prenotazione al bucato fresco e piegato."
+  },
+  "testimonials": {
+    "title": "Cosa Dicono i Nostri Clienti",
+    "subtitle": "Recensioni reali da clienti soddisfatti"
+  },
+  "booking": {
+    "title": "Prenota il Tuo Servizio",
+    "subtitle": "Programma il tuo ritiro in pochi minuti",
+    "badge": "Prenotazione Rapida",
+    "heading": "Prenota il Tuo Servizio di Lavanderia",
+    "subtitleFull": "A partire da €20 per sacco · Ordine minimo di 10 sacchi · Ritiro in hotel, Lavaggio, Piegatura e Consegna",
+    "fullName": "Nome Completo",
+    "email": "Email",
+    "phone": "Telefono",
+    "tourCode": "Codice Tour",
+    "company": "Compagnia / Agenzia",
+    "hotel": "Hotel",
+    "date": "Data",
+    "time": "Ora",
+    "notes": "Note",
+    "selectCompany": "Seleziona compagnia...",
+    "selectHotel": "Seleziona hotel...",
+    "selectDate": "Seleziona data...",
+    "selectTime": "Seleziona ora...",
+    "submit": "Conferma la richiesta di prenotazione",
+    "sending": "Invio richiesta...",
+    "successTitle": "Prenotazione Ricevuta!",
+    "successMessage": "Abbiamo ricevuto la tua richiesta. Il nostro team confermerà il tuo ritiro a breve.",
+    "done": "Fatto",
+    "placeholders": {
+      "fullName": "Mario Rossi",
+      "email": "mario@esempio.com",
+      "phone": "+39 333 123 4567",
+      "tourCode": "TC-2024-001",
+      "notes": "Eventuali richieste speciali o note..."
+    },
+    "errors": {
+      "fullName": "Il nome completo è richiesto",
+      "email": "Inserisci un indirizzo email valido",
+      "phone": "Il numero di telefono è richiesto",
+      "tourCode": "Il codice tour è richiesto",
+      "company": "Seleziona una compagnia",
+      "hotel": "Seleziona un hotel",
+      "date": "Seleziona una data",
+      "time": "Seleziona un orario"
+    },
+    "toast": {
+      "success": "Richiesta di prenotazione inviata",
+      "successDesc": "Ti contatteremo a breve con la conferma del ritiro.",
+      "error": "Impossibile inviare la richiesta di prenotazione",
+      "errorDesc": "Riprova tra un momento."
+    }
+  },
+  "review": {
+    "title": "Lascia una Recensione",
+    "subtitle": "Condividi la tua esperienza",
+    "badge": "Lascia una Recensione",
+    "heading": "Condividi la Tua Esperienza",
+    "subtitleFull": "Ci piacerebbe sapere come abbiamo fatto.",
+    "yourName": "Il Tuo Nome",
+    "yourEmail": "La Tua Email",
+    "service": "Servizio",
+    "selectService": "Seleziona un servizio...",
+    "yourRating": "La Tua Valutazione",
+    "yourReview": "La Tua Recensione",
+    "submit": "Invia Recensione",
+    "submitting": "Invio in corso...",
+    "successTitle": "Recensione Pubblicata!",
+    "successMessage": "Grazie per il tuo feedback. Apprezziamo il tuo contributo!",
+    "placeholders": {
+      "name": "Il tuo nome",
+      "email": "La tua email",
+      "review": "Raccontaci la tua esperienza..."
+    },
+    "errors": {
+      "name": "Il tuo nome è richiesto",
+      "email": "La tua email è richiesta",
+      "emailInvalid": "Inserisci un'email valida",
+      "service": "Seleziona un servizio",
+      "rating": "Seleziona una valutazione"
+    },
+    "toast": {
+      "success": "Feedback ricevuto",
+      "successDesc": "Grazie per aver condiviso la tua esperienza con noi.",
+      "error": "Impossibile inviare il feedback",
+      "errorDesc": "Riprova tra un momento."
+    }
+  },
+  "footer": {
+    "rights": "Tutti i diritti riservati",
+    "contact": "Contattaci",
+    "needHelp": "Hai Bisogno di Aiuto?",
+    "contactUs": "Contattaci per qualsiasi domanda"
+  }
+}

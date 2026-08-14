@@ -1,0 +1,40 @@
+import type { Testimonial } from "@/types";
+
+export const testimonials: Testimonial[] = [
+  {
+    id: 1,
+    name: "Joey",
+    name_italian: "Joey",
+    date: "11 May",
+    rating: 5,
+    review: "Thank you great service. Service was 10/10 and the quality vs price was great. My guests very happy so if you are interested then look them up. I can pass on details if you like!",
+    review_italian: "Grazie ottimo servizio. Il servizio è stato 10/10 e la qualità rispetto al prezzo è stata ottima. I miei ospiti molto felici, quindi se sei interessato cercali. Posso passare i dettagli se vuoi!",
+    designation: "Tour Director",
+    designation_italian: "Direttore Turistico",
+    location: "Roma",
+  },
+  {
+    id: 2,
+    name: "Victor",
+    name_italian: "Victor",
+    date: "11 August",
+    rating: 5,
+    review: "Thank you again LaundryLine Roma. My group extremely happy with your service. Fantastic quality and speed 100%!",
+    review_italian: "Grazie ancora LaundryLine Roma. Il mio gruppo estremamente felice del vostro servizio. Qualità fantastica e velocità al 100%!",
+    designation: "Group Leader",
+    designation_italian: "Capogruppo",
+    location: "Roma",
+  },
+  {
+    id: 3,
+    name: "Julie",
+    name_italian: "Julie",
+    date: "12 September",
+    rating: 5,
+    review: "Thank you, awesome service!! Fantastic!!! Grazie mille!!!",
+    review_italian: "Grazie, servizio fantastico!! Fantastico!!! Grazie mille!!!",
+    designation: "Travel Guide",
+    designation_italian: "Guida Turistica",
+    location: "Roma",
+  },
+];

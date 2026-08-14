@@ -1,0 +1,20 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+
+export function I18nProvider({ children }: { children: React.ReactNode }) {
+  const [isReady, setIsReady] = useState(false);
+
+  useEffect(() => {
+    // Import i18n config only on client side
+    import('@/lib/i18n/config').then(() => {
+      setIsReady(true);
+    });
+  }, []);
+
+  if (!isReady) {
+    return null;
+  }
+
+  return <>{children}</>;
+}

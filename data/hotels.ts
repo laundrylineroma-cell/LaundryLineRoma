@@ -1,0 +1,27 @@
+import type { Hotel } from "@/types";
+
+export const hotels: Hotel[] = [
+  { id: 1, name: "Aran Mantegna", name_italian: "Aran Mantegna", value: "aran-mantegna", location: "Roma" },
+  { id: 2, name: "Aran Park", name_italian: "Aran Park", value: "aran-park", location: "Roma" },
+  { id: 3, name: "Ateneo Garden Palace", name_italian: "Ateneo Garden Palace", value: "ateneo-garden-palace", location: "Roma" },
+  { id: 4, name: "Beverly Hills", name_italian: "Beverly Hills", value: "beverly-hills", location: "Roma" },
+  { id: 5, name: "Black", name_italian: "Black", value: "black", location: "Roma" },
+  { id: 6, name: "Club House", name_italian: "Club House", value: "club-house", location: "Roma" },
+  { id: 7, name: "Colombo", name_italian: "Colombo", value: "colombo", location: "Roma" },
+  { id: 8, name: "Crown Plaza St Peter's", name_italian: "Crown Plaza St Peter's", value: "crown-plaza-st-peters", location: "Roma" },
+  { id: 9, name: "Domus Mariae Palazzo Carpegna", name_italian: "Domus Mariae Palazzo Carpegna", value: "domus-mariae", location: "Roma" },
+  { id: 10, name: "Executive Style", name_italian: "Executive Style", value: "executive-style", location: "Roma" },
+  { id: 11, name: "Helio Cabala", name_italian: "Helio Cabala", value: "helio-cabala", location: "Roma" },
+  { id: 12, name: "Idea Nomentana", name_italian: "Idea Nomentana", value: "idea-nomentana", location: "Roma" },
+  { id: 13, name: "Idea Z3", name_italian: "Idea Z3", value: "idea-z3", location: "Roma" },
+  { id: 14, name: "Kolbe", name_italian: "Kolbe", value: "kolbe", location: "Roma" },
+  { id: 15, name: "NH Giustiniano", name_italian: "NH Giustiniano", value: "nh-giustiniano", location: "Roma" },
+  { id: 16, name: "Park Roma Cassia", name_italian: "Park Roma Cassia", value: "park-roma-cassia", location: "Roma" },
+  { id: 17, name: "Pineta Palace", name_italian: "Pineta Palace", value: "pineta-palace", location: "Roma" },
+  { id: 18, name: "Princess", name_italian: "Princess", value: "princess", location: "Roma" },
+  { id: 19, name: "Raganelli", name_italian: "Raganelli", value: "raganelli", location: "Roma" },
+  { id: 20, name: "Regent", name_italian: "Regent", value: "regent", location: "Roma" },
+  { id: 21, name: "Romanico Palace", name_italian: "Romanico Palace", value: "romanico-palace", location: "Roma" },
+  { id: 22, name: "Shangri La Corsetti", name_italian: "Shangri La Corsetti", value: "shangri-la-corsetti", location: "Roma" },
+  { id: 23, name: "Other", name_italian: "Altro", value: "other", location: "Roma" },
+];
