@@ -4,9 +4,9 @@ export const siteConfig: SiteConfig = {
   brandName: "LaundryLine Roma",
   tagline: "Wash, Fold & Deliver",
   tagline_italian: "FACILE, VELOCE & CONSEGNATO",
-  phone: "+39 329 017 25 90",
+  phone: "++39 352 225 4257",
   phones: ["+39338908937", "+393248378273"],
-  whatsapp: "+393458474968",
+  whatsapp: "+39 352 225 4257",
   email: "info@laundrylineroma.com",
   poweredBy: "xonex.it",
   navLinks: [
