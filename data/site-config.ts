@@ -4,7 +4,7 @@ export const siteConfig: SiteConfig = {
   brandName: "LaundryLine Roma",
   tagline: "Wash, Fold & Deliver",
   tagline_italian: "FACILE, VELOCE & CONSEGNATO",
-  phone: "++39 352 225 4257",
+  phone: "+39 352 225 4257",
   phones: ["+39338908937", "+393248378273"],
   whatsapp: "+39 352 225 4257",
   email: "info@laundrylineroma.com",
