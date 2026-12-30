@@ -3,6 +3,8 @@
 import { siteConfig } from "@/data/site-config";
 
 export function WhatsAppFloat() {
+  if (!siteConfig.whatsapp) return null;
+
   const digits = siteConfig.whatsapp.replace(/[^\d]/g, "");
 
   return (
