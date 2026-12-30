@@ -7,7 +7,7 @@ export const siteConfig: SiteConfig = {
   phone: "+39 352 225 4257",
   phones: ["+39338908937", "+393248378273"],
   whatsapp: "+39 352 225 4257",
-  email: "info@laundrylineroma.com",
+  email: "info@laundrylineroma.com ",
   poweredBy: "xonex.it",
   navLinks: [
     {id: 1, label: "Home", label_italian: "Home", href: "#home"},
