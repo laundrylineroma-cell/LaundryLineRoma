@@ -5,6 +5,7 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import { Providers } from "@/components/providers";
 import { Toaster } from "@/components/ui/sonner";
 import { I18nProvider } from "@/components/providers/i18n-provider";
+import { WhatsAppFloat } from "@/components/common/whatsapp-float";
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -91,6 +92,7 @@ export default function RootLayout({
         <I18nProvider>
           <Providers>
             {children}
+            <WhatsAppFloat />
             <Toaster position="top-right" richColors closeButton expand />
           </Providers>
         </I18nProvider>

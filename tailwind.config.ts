@@ -102,6 +102,10 @@ const config: Config = {
           from: { opacity: '0', transform: 'translateY(24px)' },
           to: { opacity: '1', transform: 'translateY(0)' },
         },
+        'whatsapp-ping': {
+          '0%': { transform: 'scale(1)', opacity: '0.6' },
+          '100%': { transform: 'scale(1.5)', opacity: '0' },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
@@ -111,6 +115,7 @@ const config: Config = {
         shimmer: 'shimmer 3s linear infinite',
         'orb-rotate': 'orb-rotate 20s linear infinite',
         'fade-up': 'fade-up 0.6s ease-out forwards',
+        'whatsapp-ping': 'whatsapp-ping 2.2s cubic-bezier(0,0,0.2,1) infinite',
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
